@@ -1,0 +1,73 @@
+{
+  "example_fit": {
+    "true_ka": "2.5e+05",
+    "fitted_ka": "2.51e+05",
+    "true_kd": "0.0012",
+    "fitted_kd": "0.00119",
+    "true_KD": "4.8e-09",
+    "fitted_KD": "4.74e-09",
+    "KD_ci": [
+      "4.68e-09",
+      "4.8e-09"
+    ],
+    "KD_error_percent": 1.17,
+    "residual_rms_RU": 1.51
+  },
+  "recovery": [
+    {
+      "true_KD": "4e-10",
+      "fitted_KD": "3.14e-10",
+      "ratio": 0.786
+    },
+    {
+      "true_KD": "1.2e-09",
+      "fitted_KD": "1.16e-09",
+      "ratio": 0.966
+    },
+    {
+      "true_KD": "4.8e-09",
+      "fitted_KD": "4.77e-09",
+      "ratio": 0.994
+    },
+    {
+      "true_KD": "2e-08",
+      "fitted_KD": "1.99e-08",
+      "ratio": 0.996
+    },
+    {
+      "true_KD": "8e-08",
+      "fitted_KD": "7.96e-08",
+      "ratio": 0.994
+    }
+  ],
+  "quality_cases": [
+    {
+      "case": "well-designed run",
+      "usable": true,
+      "warnings": [],
+      "fitted_KD": "4.86e-09",
+      "true_KD": "4.8e-09"
+    },
+    {
+      "case": "no measurable dissociation",
+      "usable": false,
+      "warnings": [
+        "less than 5% decay after the switch to buffer; kd is not identifiable from this trace",
+        "the concentration series does not bracket KD"
+      ],
+      "fitted_KD": "4e-12",
+      "true_KD": "8e-12"
+    },
+    {
+      "case": "series far below $K_D$",
+      "usable": false,
+      "warnings": [
+        "less than 5% decay after the switch to buffer; kd is not identifiable from this trace",
+        "residual RMS is large next to the signal; the 1:1 model may be the wrong one",
+        "the KD interval spans more than a decade"
+      ],
+      "fitted_KD": "1.67e-09",
+      "true_KD": "5e-05"
+    }
+  ]
+}
